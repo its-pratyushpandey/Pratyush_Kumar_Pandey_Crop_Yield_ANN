@@ -101,7 +101,3 @@ This project shows how artificial neural networks can be used to predict crop yi
 It also helps understand different crop productivity levels using historical farming and weather data.
 
 The results represent the model's performance on the available dataset. Predictions are estimates and do not guarantee actual crop yields or replace expert farming advice.
-
-## Author
-
-**Pratyush Kumar Pandey**
